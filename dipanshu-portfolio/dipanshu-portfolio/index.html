@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dipanshu Mishra — Computer Science student and aspiring Data Analyst. Projects in Power BI, SQL, Python and web development.">
+  <title>Dipanshu Mishra | Data Analyst Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#08111f;--panel:#101d30;--panel2:#13243a;--text:#edf4ff;--muted:#9aabc2;--line:rgba(180,205,235,.13);--accent:#69e0c0;--blue:#78a9ff;--max:1160px}
+    *{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+    body{font-family:"DM Sans",sans-serif;background:radial-gradient(circle at 80% 0%,#142b46 0,transparent 32%),var(--bg);color:var(--text);line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(8,17,31,.86);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    nav{height:74px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font:700 1.15rem "Space Grotesk";letter-spacing:-.5px}.brand span{color:var(--accent)}
+    .navlinks{display:flex;gap:27px;align-items:center;font-size:.91rem;color:var(--muted)}
+    .navlinks a:hover{color:var(--accent)}.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 12px;border-radius:9px}
+    .hero{padding:100px 0 76px;display:grid;grid-template-columns:1.35fr .65fr;gap:60px;align-items:center;min-height:590px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--accent);font-size:.85rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+    .dot{height:8px;width:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 14px var(--accent)}
+    h1,h2,h3{font-family:"Space Grotesk";line-height:1.15;letter-spacing:-.04em}
+    h1{font-size:clamp(2.8rem,6vw,5.1rem);margin:22px 0 16px}h1 span{color:var(--accent)}
+    .hero h2{font-size:1.25rem;color:#c6d7ed;letter-spacing:-.02em;margin-bottom:18px}
+    .lead{color:var(--muted);font-size:1.08rem;max-width:650px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn{padding:12px 19px;border-radius:10px;font-weight:700;font-size:.93rem;border:1px solid var(--line);transition:.2s;display:inline-flex;align-items:center;gap:9px}
+    .btn.primary{background:var(--accent);color:#071820;border-color:var(--accent)}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+    .hero-card{background:linear-gradient(145deg,#172c45,#0d192a);border:1px solid var(--line);padding:30px;border-radius:22px;box-shadow:0 25px 80px #0005}
+    .avatar{width:105px;height:105px;border-radius:28px;background:linear-gradient(135deg,var(--accent),var(--blue));display:grid;place-items:center;color:#071820;font:700 2.3rem "Space Grotesk";margin-bottom:22px}
+    .hero-card h3{font-size:1.35rem;margin-bottom:6px}.hero-card p{color:var(--muted);font-size:.92rem}
+    .quick{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}.quick div{background:#ffffff08;border:1px solid var(--line);padding:13px;border-radius:12px}
+    .quick strong{display:block;color:var(--accent);font:700 1.3rem "Space Grotesk"}.quick small{color:var(--muted)}
+    section{padding:76px 0}.section-tag{color:var(--accent);font-size:.8rem;text-transform:uppercase;letter-spacing:.14em;font-weight:700}
+    .section-title{font-size:clamp(2rem,4vw,3rem);margin:10px 0 15px}.section-intro{color:var(--muted);max-width:700px;margin-bottom:35px}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:26px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:27px}
+    .panel p{color:var(--muted)}.facts{display:grid;gap:13px}.fact{display:flex;justify-content:space-between;gap:20px;padding-bottom:12px;border-bottom:1px solid var(--line)}.fact:last-child{border:0;padding:0}.fact span{color:var(--muted);text-align:right}
+    .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .skill-card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}.skill-card h3{font-size:1.08rem;margin-bottom:13px}.chips{display:flex;flex-wrap:wrap;gap:8px}
+    .chip{font-size:.82rem;color:#c8d8ed;background:#ffffff09;border:1px solid var(--line);padding:6px 10px;border-radius:8px}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+    .project{background:linear-gradient(155deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:25px;display:flex;flex-direction:column;min-height:310px}
+    .project-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}.project-icon{height:45px;width:45px;border-radius:13px;background:#69e0c01a;color:var(--accent);display:grid;place-items:center;font-size:1.35rem}
+    .project h3{font-size:1.35rem;margin-bottom:10px}.project p{color:var(--muted);font-size:.94rem}.project .chips{margin:18px 0 22px}
+    .project-links{display:flex;gap:18px;margin-top:auto;font-weight:700;font-size:.9rem}.project-links a{color:var(--accent)}.project-links a:hover{text-decoration:underline}
+    .timeline{display:grid;gap:15px}.timeline-item{display:grid;grid-template-columns:170px 1fr;gap:20px;padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:15px}.timeline-item time{color:var(--accent);font-weight:700;font-size:.9rem}.timeline-item h3{font-size:1.08rem;margin-bottom:5px}.timeline-item p{color:var(--muted);font-size:.92rem}
+    .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:22px}.contact-list{display:grid;gap:16px;margin-top:20px}.contact-item{padding:14px;background:#ffffff08;border:1px solid var(--line);border-radius:12px}.contact-item small{display:block;color:var(--muted);margin-bottom:3px}.contact-item a{color:var(--accent);overflow-wrap:anywhere}
+    form{display:grid;gap:12px}input,textarea{width:100%;padding:14px 15px;border-radius:10px;border:1px solid var(--line);background:#081525;color:var(--text);font:inherit;outline:none}input:focus,textarea:focus{border-color:var(--accent)}textarea{min-height:130px;resize:vertical}
+    footer{padding:25px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.87rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:70px;gap:35px}.hero-card{max-width:480px}.skills-grid{grid-template-columns:repeat(2,1fr)}.about-grid,.contact-grid{grid-template-columns:1fr}}
+    @media(max-width:650px){.wrap{width:min(100% - 30px,var(--max))}.menu{display:block}.navlinks{display:none;position:absolute;top:74px;left:0;right:0;background:#0b1728;padding:20px 25px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.hero{min-height:auto;padding:65px 0 45px}section{padding:58px 0}.skills-grid,.projects{grid-template-columns:1fr}.timeline-item{grid-template-columns:1fr;gap:6px}.quick{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+<header><nav class="wrap">
+  <a class="brand" href="#home">Dipanshu<span>.</span></a>
+  <button class="menu" id="menuBtn" aria-label="Toggle navigation">☰</button>
+  <div class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+</nav></header>
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow"><span class="dot"></span> Open to internships & entry-level opportunities</div>
+      <h1>Hi, I'm <span>Dipanshu</span><br>Mishra.</h1>
+      <h2>Aspiring Data Analyst | SQL · Power BI · Excel · Python</h2>
+      <p class="lead">I enjoy turning raw data into clear insights. I’m a Computer Science undergraduate building practical skills in data analysis, business intelligence and software projects.</p>
+      <div class="actions"><a class="btn primary" href="#projects">Explore Projects ↗</a><a class="btn" href="mailto:mishradipanshu621@gmail.com">Contact Me</a></div>
+    </div>
+    <aside class="hero-card">
+      <div class="avatar">DM</div>
+      <h3>Dipanshu Mishra</h3><p>Computer Science Undergraduate<br>RGPV, Bhopal</p>
+      <div class="quick"><div><strong>01</strong><small>Power BI project</small></div><div><strong>02</strong><small>Featured projects</small></div></div>
+      <p style="margin-top:18px"><a href="https://github.com/mishradipanshu621-cell" target="_blank" rel="noreferrer">GitHub Profile ↗</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/dipanshu-mishra-70a612353" target="_blank" rel="noreferrer">LinkedIn ↗</a></p>
+    </aside>
+  </div>
+
+  <section id="about"><div class="wrap">
+    <div class="section-tag">A little about me</div><h2 class="section-title">About Me</h2>
+    <p class="section-intro">Computer Science student focused on data analytics and practical technology projects.</p>
+    <div class="about-grid">
+      <div class="panel"><p>I’m pursuing a B.Tech in Computer Science Engineering at Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV), Bhopal. I’m developing my foundation in SQL, Python, Excel and Power BI, with an interest in solving business problems through data.</p><br><p>My current work includes an interactive E-Commerce Sales Dashboard in Power BI and ResumeIQ, an AI-powered resume analyzer project. I’m keen to learn, build useful projects and grow into a Data Analyst role.</p></div>
+      <div class="panel facts">
+        <div class="fact"><strong>Education</strong><span>B.Tech CSE</span></div>
+        <div class="fact"><strong>University</strong><span>RGPV, Bhopal</span></div>
+        <div class="fact"><strong>Focus</strong><span>Data Analytics</span></div>
+        <div class="fact"><strong>Based in</strong><span>India</span></div>
+        <div class="fact"><strong>Current status</strong><span>Student</span></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="section-tag">What I work with</div><h2 class="section-title">Skills & Tools</h2>
+    <p class="section-intro">A growing toolkit for data analysis, visualization and development.</p>
+    <div class="skills-grid">
+      <div class="skill-card"><h3>Data Analysis</h3><div class="chips"><span class="chip">Data Cleaning</span><span class="chip">EDA</span><span class="chip">KPI Analysis</span><span class="chip">RFM Analysis</span><span class="chip">Cohort Analysis</span></div></div>
+      <div class="skill-card"><h3>SQL & Databases</h3><div class="chips"><span class="chip">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">Joins</span><span class="chip">CTEs</span><span class="chip">Window Functions</span><span class="chip">Subqueries</span></div></div>
+      <div class="skill-card"><h3>Power BI</h3><div class="chips"><span class="chip">Power Query</span><span class="chip">DAX</span><span class="chip">Data Modeling</span><span class="chip">Dashboards</span><span class="chip">Visualizations</span></div></div>
+      <div class="skill-card"><h3>Python</h3><div class="chips"><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Matplotlib</span><span class="chip">Seaborn</span><span class="chip">SciPy</span></div></div>
+      <div class="skill-card"><h3>Microsoft Excel</h3><div class="chips"><span class="chip">Pivot Tables</span><span class="chip">XLOOKUP</span><span class="chip">INDEX-MATCH</span><span class="chip">Power Query</span><span class="chip">Dashboards</span></div></div>
+      <div class="skill-card"><h3>Developer Tools</h3><div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">VS Code</span><span class="chip">Jupyter Notebook</span></div></div>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <div class="section-tag">Things I've built</div><h2 class="section-title">Featured Projects</h2>
+    <p class="section-intro">A selection of practical projects. Open the repositories to explore the code, files and documentation.</p>
+    <div class="projects">
+      <article class="project"><div class="project-top"><div class="project-icon">▥</div><span class="chip">Power BI</span></div>
+        <h3>E-Commerce Sales Dashboard</h3>
+        <p>Interactive Power BI dashboard to explore e-commerce performance through Total Amount, Total Profit, Total Quantity and Average Order Value (AOV), with quarterly filters and breakdowns by state, category, month, customer, payment mode and sub-category.</p>
+        <div class="chips"><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">CSV</span><span class="chip">Data Visualization</span></div>
+        <div class="project-links"><a href="https://github.com/mishradipanshu621-cell/E---Commerce---Sales---Dashboard" target="_blank" rel="noreferrer">↗ GitHub Repository</a></div>
+      </article>
+      <article class="project"><div class="project-top"><div class="project-icon">✦</div><span class="chip">AI / Web App</span></div>
+        <h3>ResumeIQ – AI Resume Analyzer</h3>
+        <p>AI-powered resume analyzer and ATS score checker. The project is designed to help users review resumes against a selected job role and job description.</p>
+        <div class="chips"><span class="chip">JavaScript</span><span class="chip">Node.js</span><span class="chip">Web Development</span><span class="chip">AI</span></div>
+        <div class="project-links"><a href="https://github.com/mishradipanshu621-cell/ResumeIQ" target="_blank" rel="noreferrer">↗ GitHub Repository</a><a href="https://resumeiq-cfka.onrender.com/" target="_blank" rel="noreferrer">↗ Live Demo</a></div>
+      </article>
+    </div>
+  </div></section>
+
+  <section id="education"><div class="wrap">
+    <div class="section-tag">Academic background</div><h2 class="section-title">Education</h2>
+    <div class="timeline">
+      <div class="timeline-item"><time>Aug 2024 – Present</time><div><h3>B.Tech – Computer Science Engineering</h3><p>Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV), Bhopal</p></div></div>
+      <div class="timeline-item"><time>2024</time><div><h3>Class XII – CBSE</h3><p>Senior Secondary · 76%</p></div></div>
+      <div class="timeline-item"><time>2022</time><div><h3>Class X – CBSE</h3><p>Secondary · 81%</p></div></div>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="section-tag">Let's connect</div><h2 class="section-title">Get In Touch</h2>
+    <p class="section-intro">I’m open to discussing Data Analyst internships, entry-level opportunities and project collaborations.</p>
+    <div class="contact-grid">
+      <div class="panel"><h3>Contact Details</h3><div class="contact-list">
+        <div class="contact-item"><small>Email</small><a href="mailto:mishradipanshu621@gmail.com">mishradipanshu621@gmail.com</a></div>
+        <div class="contact-item"><small>Phone</small><a href="tel:+916390659366">+91 6390659366</a></div>
+        <div class="contact-item"><small>GitHub</small><a href="https://github.com/mishradipanshu621-cell" target="_blank" rel="noreferrer">github.com/mishradipanshu621-cell ↗</a></div>
+        <div class="contact-item"><small>LinkedIn</small><a href="https://linkedin.com/in/dipanshu-mishra-70a612353" target="_blank" rel="noreferrer">Connect on LinkedIn ↗</a></div>
+      </div></div>
+      <div class="panel"><h3 style="margin-bottom:18px">Send a Message</h3>
+        <form id="contactForm"><input id="name" type="text" placeholder="Your Name" required><input id="email" type="email" placeholder="Your Email" required><textarea id="message" placeholder="Write your message..." required></textarea><button class="btn primary" type="submit">Send via Email ↗</button></form>
+      </div>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Dipanshu Mishra. All rights reserved.</span><span>Designed & built with care.</span></div></footer>
+<script>
+  const menuBtn=document.getElementById('menuBtn'), nav=document.getElementById('navlinks');
+  menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+  document.getElementById('year').textContent=new Date().getFullYear();
+  document.getElementById('contactForm').addEventListener('submit',e=>{
+    e.preventDefault();
+    const name=document.getElementById('name').value.trim();
+    const email=document.getElementById('email').value.trim();
+    const message=document.getElementById('message').value.trim();
+    const subject=encodeURIComponent('Portfolio contact from '+name);
+    const body=encodeURIComponent('Name: '+name+'\nEmail: '+email+'\n\n'+message);
+    window.location.href='mailto:mishradipanshu621@gmail.com?subject='+subject+'&body='+body;
+  });
+</script>
+</body>
+</html>
